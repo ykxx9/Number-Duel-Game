@@ -207,10 +207,12 @@ while True:
         print()
 
         if first_score > second_score:
-            print(f"{first_scorer.title()} wins the game!")
+            winner = first_scorer
+            print("You win the game!" if winner == 'you' else f"{winner.title()} wins the game!")
 
         elif second_score > first_score:
-            print(f"{second_scorer.title()} wins the game!")
+            winner = second_scorer
+            print("You win the game!" if winner == 'you' else f"{winner.title()} wins the game!")
 
         else:
             print("It's a tie!")
